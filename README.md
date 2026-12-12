@@ -32,30 +32,24 @@ pip install -r requirements.txt
 ```
 
 ### Cấu hình cơ sở dữ liệu
-Sao chép `backend/.env.example` thành `backend/.env` và chọn **1 trong 2 cách**:
+Sao chép `backend/.env.example` thành `backend/.env` và chọn **1 trong 3 cách**:
 
-- **Cách A — Chạy nhanh bằng SQLite (không cần cài PostgreSQL)**:
-  Mở `backend/.env` và đặt:
-  ```env
-  USE_SQLITE=1
+- **Cách A — Restore từ file SQL gốc (`tdmt_sach.sql`, PostgreSQL)**:
+  Tạo database tên `tmdt_sach` trong pgAdmin/PostgreSQL (PostgreSQL 18+) rồi import file `tdmt_sach.sql` ở thư mục gốc (`psql -U postgres -d tmdt_sach -f tdmt_sach.sql`), sau đó chạy `python manage.py runserver`.
+- **Cách B — Tạo mới bằng Django Migrations + dữ liệu mẫu (PostgreSQL bất kỳ phiên bản)**:
+  Tạo database `tmdt_sach`, cập nhật `backend/.env` (`USE_SQLITE=0` và mật khẩu Postgres của máy bạn) rồi chạy:
+  ```bash
+  python manage.py migrate
+  python manage.py seed_data
+  python manage.py runserver
   ```
-- **Cách B — Dùng PostgreSQL (mặc định)**:
-  Tạo database tên `tmdt_sach` trong pgAdmin/PostgreSQL và cập nhật thông tin kết nối trong `backend/.env`:
-  ```env
-  USE_SQLITE=0
-  DB_NAME=tmdt_sach
-  DB_USER=postgres
-  DB_PASSWORD=123
-  DB_HOST=localhost
-  DB_PORT=5432
+- **Cách C — Chạy nhanh bằng SQLite (không cần cài PostgreSQL)**:
+  Mở `backend/.env` và đặt `USE_SQLITE=1`, sau đó chạy:
+  ```bash
+  python manage.py migrate
+  python manage.py seed_data
+  python manage.py runserver
   ```
-
-### Tạo bảng, khởi tạo dữ liệu mẫu và chạy server
-```bash
-python manage.py migrate
-python manage.py seed_data
-python manage.py runserver
-```
 
 Backend mặc định chạy tại: `http://127.0.0.1:8000` (Swagger API docs: `http://127.0.0.1:8000/api/docs/`).
 
