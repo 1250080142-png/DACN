@@ -1,0 +1,283 @@
+/* CSS cho trang Chi Nhánh & Bản Đồ */
+.ant-layout.chinhanh-layout {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.chinhanh-layout .chinhanh-header {
+  background: #001529;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chinhanh-header-left {
+  display: flex;
+  align-items: center;
+}
+
+.chinhanh-header-title {
+  color: #fff;
+  margin-left: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.chinhanh-container {
+  padding: 24px 40px;
+}
+
+.chinhanh-page-intro {
+  margin-bottom: 20px;
+}
+
+.chinhanh-page-title {
+  margin-bottom: 6px !important;
+}
+
+.chinhanh-icon-blue {
+  color: #1890ff;
+}
+
+.chinhanh-icon-red {
+  color: #ff4d4f;
+}
+
+.chinhanh-icon-green {
+  color: #52c41a;
+}
+
+.chinhanh-list-heading {
+  margin-bottom: 16px !important;
+}
+
+.chinhanh-branch-scroll {
+  max-height: 580px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.chinhanh-route-info {
+  background: linear-gradient(135deg, #e6f7ff 0%, #f0f5ff 100%);
+  border: 1px solid #91d5ff;
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-bottom: 20px;
+}
+
+.chinhanh-route-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.chinhanh-route-title {
+  font-size: 16px;
+  color: #0050b3;
+}
+
+.chinhanh-route-loading {
+  text-align: center;
+  padding: 16px 0;
+}
+
+.chinhanh-route-body {
+  margin-top: 8px;
+}
+
+.chinhanh-route-metrics {
+  margin-bottom: 12px;
+}
+
+.chinhanh-metric-box {
+  background: #fff;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+  border: 1px solid #d9d9d9;
+}
+
+.chinhanh-metric-label {
+  font-size: 12px;
+}
+
+.chinhanh-metric-val {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.chinhanh-metric-val.distance {
+  color: #1890ff;
+}
+
+.chinhanh-metric-val.duration {
+  color: #52c41a;
+}
+
+.chinhanh-full-width {
+  width: 100%;
+}
+
+.ant-btn.chinhanh-gmaps-btn {
+  background: #ea4335;
+  border-color: #ea4335;
+  font-weight: bold;
+}
+
+.chinhanh-card {
+  border-radius: 10px;
+  margin-bottom: 16px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: 1px solid #e8e8e8;
+}
+
+.chinhanh-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(24, 144, 255, 0.15);
+  border-color: #91d5ff;
+}
+
+.chinhanh-card-active {
+  border: 2px solid #1890ff !important;
+  background-color: #f0f7ff;
+  box-shadow: 0 6px 16px rgba(24, 144, 255, 0.2);
+}
+
+.chinhanh-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.chinhanh-card-name {
+  font-size: 16px;
+  color: #262626;
+}
+
+.chinhanh-card-active .chinhanh-card-name {
+  color: #1890ff;
+}
+
+.chinhanh-card-addr {
+  margin: 8px 0 6px 0 !important;
+  font-size: 13px;
+  color: #595959;
+}
+
+.chinhanh-card-phone {
+  margin-bottom: 12px !important;
+  font-size: 13px;
+  color: #595959;
+}
+
+.chinhanh-card-actions {
+  width: 100%;
+  justify-content: flex-end;
+}
+
+.chinhanh-map-wrapper {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f0f0f0;
+}
+
+.chinhanh-map-toolbar {
+  padding: 12px 18px;
+  background: #fafafa;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chinhanh-map-hint {
+  font-size: 12px;
+}
+
+.chinhanh-map {
+  width: 100%;
+  height: 580px;
+  z-index: 1;
+}
+
+.chinhanh-popup {
+  font-size: 14px;
+}
+
+.chinhanh-popup-title {
+  color: #1890ff;
+}
+
+.chinhanh-popup-btn {
+  margin-top: 8px;
+  background: #1890ff;
+  color: #fff;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Custom Marker Styles */
+.custom-user-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1890ff;
+  color: #fff;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  font-size: 16px;
+  animation: pulse-ring 2s infinite;
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(24, 144, 255, 0.7), 0 2px 8px rgba(0, 0, 0, 0.35);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(24, 144, 255, 0), 0 2px 8px rgba(0, 0, 0, 0.35);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(24, 144, 255, 0), 0 2px 8px rgba(0, 0, 0, 0.35);
+  }
+}
+
+.custom-store-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5222d;
+  color: #fff;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.custom-store-marker:hover,
+.custom-store-marker.active {
+  transform: scale(1.2);
+  background: #cf1322;
+  box-shadow: 0 4px 12px rgba(207, 19, 34, 0.5);
+}
+
+@media (max-width: 768px) {
+  .chinhanh-container {
+    padding: 16px;
+  }
+
+  .chinhanh-map {
+    height: 400px;
+  }
+}

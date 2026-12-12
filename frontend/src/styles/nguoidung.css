@@ -1,0 +1,36 @@
+.nguoidung-container {
+  background-color: #fff;
+  padding: 24px;
+  border-radius: 8px;
+}
+
+.nguoidung-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.nguoidung-header h2 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.nguoidung-empty-text {
+  color: #8c8c8c;
+  font-style: italic;
+}
+
+.nguoidung-dash {
+  color: #aaa;
+}
+
+.ant-select.nguoidung-role-select {
+  width: 170px;
+}
+
+.ant-tag.nguoidung-role-tag {
+  margin-right: 0;
+}

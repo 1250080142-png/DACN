@@ -1,0 +1,51 @@
+/* CSS cho trang Giỏ hàng */
+.ant-layout.cart-layout {
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+.cart-content {
+  padding: 32px 50px;
+}
+
+.ant-btn.cart-back-btn {
+  margin-bottom: 20px;
+}
+
+.cart-book-img {
+  width: 60px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.ant-input-number.cart-qty-input {
+  width: 55px;
+  text-align: center;
+}
+
+.cart-stock-hint {
+  font-size: 11px;
+  color: #8c8c8c;
+}
+
+.cart-table {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.ant-card.cart-summary-card {
+  margin-top: 24px;
+  text-align: right;
+}
+
+.cart-total-price {
+  color: #ff4d4f;
+}
+
+@media (max-width: 768px) {
+  .cart-content {
+    padding: 16px;
+  }
+}

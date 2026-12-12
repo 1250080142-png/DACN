@@ -1,0 +1,693 @@
+/* --- STAFF.CSS: POS & RECEIPT PRINTING STYLES --- */
+
+@media print {
+  @page {
+    size: 80mm auto;
+    margin: 4mm;
+  }
+
+  /* Ẩn các thành phần giao diện không cần in */
+  body {
+    background: #fff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  #root,
+  .ant-layout,
+  .ant-layout-header,
+  .ant-layout-content,
+  .ant-layout-sider,
+  .ant-modal-mask,
+  .ant-modal-header,
+  .ant-modal-footer,
+  .ant-modal-close,
+  .no-print,
+  .ant-btn {
+    display: none !important;
+  }
+
+  /* Đảm bảo Ant Modal chứa hóa đơn không bị ẩn */
+  .ant-modal-root,
+  .ant-modal-wrap,
+  .ant-modal,
+  .ant-modal-content,
+  .ant-modal-body {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    overflow: visible !important;
+  }
+
+  #printable-receipt {
+    display: block !important;
+    visibility: visible !important;
+    width: 78mm !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    padding: 6px !important;
+    background: #fff !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    border: 1px dashed #333 !important;
+    font-family: 'Courier New', Courier, monospace, sans-serif !important;
+  }
+
+  #printable-receipt * {
+    visibility: visible !important;
+    color: #000 !important;
+  }
+}
+
+/* Khung hiển thị hóa đơn bán lẻ */
+.pos-receipt-box {
+  background: #fff;
+  border: 1px dashed #bbb;
+  padding: 20px 24px;
+  border-radius: 6px;
+  font-family: 'Courier New', Courier, monospace, sans-serif;
+  color: #1f1f1f;
+  max-width: 440px;
+  margin: 0 auto;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.pos-receipt-header {
+  text-align: center;
+  border-bottom: 1px dashed #666;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+}
+
+.pos-receipt-title {
+  font-size: 17px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  margin-top: 6px;
+}
+
+.pos-receipt-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 13px;
+}
+
+.pos-receipt-table th {
+  border-bottom: 1px solid #333;
+  padding: 6px 4px;
+  text-align: left;
+}
+
+.pos-receipt-table td {
+  padding: 6px 4px;
+  border-bottom: 1px dotted #ccc;
+}
+
+.pos-receipt-summary {
+  border-top: 1px dashed #666;
+  padding-top: 10px;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.pos-receipt-footer {
+  text-align: center;
+  border-top: 1px dashed #666;
+  padding-top: 12px;
+  margin-top: 14px;
+  font-size: 12px;
+  color: #555;
+}
+
+/* Header POS */
+.pos-nav-tabs .ant-tabs-nav {
+  margin-bottom: 16px;
+}
+
+.pos-layout {
+  min-height: 100vh;
+  background: #f0f2f5;
+}
+
+.pos-layout .pos-header {
+  background: #001529;
+  padding: 8px 20px;
+  height: auto;
+  min-height: 64px;
+  line-height: normal;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pos-header-group {
+  align-items: center;
+}
+
+.pos-brand {
+  white-space: nowrap;
+}
+
+.pos-brand-icon {
+  font-size: 22px;
+  color: #1890ff;
+}
+
+.pos-brand-title {
+  color: #fff;
+  font-size: 17px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.ant-radio-group.pos-tab-group {
+  white-space: nowrap;
+}
+
+.pos-tab-badge-label {
+  padding-right: 6px;
+}
+
+.ant-select.pos-branch-select {
+  width: 220px;
+}
+
+.ant-tag.pos-cashier-tag {
+  font-size: 13px;
+  padding: 4px 10px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.pos-content {
+  padding: 16px 24px;
+}
+
+/* Tables & Columns */
+.pos-invoice-item-name {
+  font-size: 13px;
+}
+
+.pos-invoice-qty-val {
+  padding: 0 6px;
+  font-weight: bold;
+}
+
+.ant-tag.pos-order-id-tag {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.pos-order-product-line {
+  font-size: 13px;
+}
+
+.pos-order-bank-stk {
+  font-size: 11px;
+  color: #1890ff;
+  margin-top: 2px;
+}
+
+.pos-order-total {
+  color: #f5222d;
+  font-size: 15px;
+}
+
+.ant-btn.pos-btn-print {
+  background: #1890ff;
+}
+
+.ant-btn.pos-btn-excel {
+  color: #389e0d;
+  border-color: #b7eb8f;
+}
+
+/* POS Tab */
+.pos-card-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ant-card.pos-panel-card {
+  border-radius: 8px;
+  min-height: 82vh;
+}
+
+.ant-card.pos-invoice-card {
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  min-height: 82vh;
+}
+
+.ant-input-affix-wrapper.pos-search-input {
+  margin-bottom: 16px;
+}
+
+.pos-products-grid {
+  max-height: 68vh;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.ant-card.pos-book-card {
+  border-radius: 6px;
+  border: 1px solid #d9d9d9;
+  text-align: center;
+  cursor: pointer;
+  opacity: 1;
+}
+
+.ant-card.pos-book-card.out-of-stock {
+  border-color: #ff4d4f;
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.ant-card.pos-book-card .ant-card-body {
+  padding: 10px;
+}
+
+.pos-book-cover {
+  height: 130px;
+  object-fit: cover;
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+}
+
+.pos-book-title {
+  display: block;
+  font-size: 13px;
+}
+
+.pos-book-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.pos-book-price {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.ant-tag.pos-book-stock-tag {
+  margin: 0;
+  font-size: 11px;
+}
+
+/* Invoice & Payment panel */
+.pos-invoice-table-wrap {
+  flex: 1;
+  overflow-y: auto;
+  max-height: 28vh;
+}
+
+.ant-divider.pos-divider-compact {
+  margin: 10px 0;
+}
+
+.pos-payment-section {
+  margin-bottom: 10px;
+}
+
+.pos-payment-heading {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.pos-full-width {
+  width: 100%;
+}
+
+.pos-cash-box {
+  background: #f6ffed;
+  border: 1px solid #b7eb8f;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.pos-cash-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.pos-cash-change-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ant-input-number.pos-cash-input {
+  width: 150px;
+}
+
+.pos-cash-change-label {
+  color: #52c41a;
+}
+
+.pos-cash-change-val {
+  color: #52c41a;
+  font-size: 16px;
+}
+
+.pos-bank-box {
+  background: #f0f5ff;
+  border: 1px solid #adc6ff;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.pos-bank-field {
+  margin-bottom: 6px;
+}
+
+.pos-bank-field-top {
+  margin-top: 6px;
+}
+
+.pos-bank-field-label {
+  font-size: 12px;
+}
+
+.ant-select.pos-bank-select,
+.pos-bank-stk-input {
+  width: 100%;
+  margin-top: 4px;
+}
+
+.pos-bank-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pos-bank-option-logo {
+  height: 18px;
+  max-width: 32px;
+  object-fit: contain;
+}
+
+.pos-prefix-bank-icon {
+  color: #1890ff;
+}
+
+.pos-total-box {
+  background: #fafafa;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #f0f0f0;
+}
+
+.pos-total-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.pos-total-value {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.ant-btn.pos-checkout-btn {
+  background: #52c41a;
+  border-color: #52c41a;
+  height: 44px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+/* Daily Sales Tab */
+.pos-stats-row {
+  margin-bottom: 16px;
+}
+
+.ant-card.pos-stat-card.blue {
+  background: #e6f7ff;
+}
+
+.ant-card.pos-stat-card.red {
+  background: #fff1f0;
+}
+
+.ant-card.pos-stat-card.green {
+  background: #f6ffed;
+}
+
+.ant-card.pos-stat-card.purple {
+  background: #f9f0ff;
+}
+
+.pos-stat-value {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+.pos-stat-value.blue {
+  color: #1890ff;
+}
+
+.pos-stat-value.red {
+  color: #f5222d;
+}
+
+.pos-stat-value.green {
+  color: #52c41a;
+}
+
+.pos-stat-value.purple {
+  color: #722ed1;
+}
+
+.ant-card.pos-toolbar-card {
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.ant-card.pos-orders-card {
+  border-radius: 8px;
+}
+
+.ant-input-affix-wrapper.pos-search-order-input {
+  width: 260px;
+}
+
+.ant-select.pos-filter-select {
+  width: 180px;
+}
+
+.pos-export-col {
+  text-align: right;
+}
+
+.ant-btn.pos-btn-export-all {
+  background: #52c41a;
+  border-color: #52c41a;
+  font-weight: bold;
+}
+
+/* QR Modal */
+.pos-qr-modal-title {
+  color: #1890ff;
+  font-size: 17px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pos-qr-modal-logo {
+  height: 24px;
+  max-width: 40px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 4px;
+  padding: 2px 4px;
+  border: 1px solid #eee;
+}
+
+.ant-btn.pos-qr-confirm-btn {
+  background: #52c41a;
+  font-weight: bold;
+}
+
+.pos-qr-modal-body {
+  text-align: center;
+  padding: 6px 0;
+}
+
+.pos-qr-modal-desc {
+  margin-bottom: 12px;
+}
+
+.pos-qr-modal-frame {
+  background: #fff;
+  padding: 12px;
+  display: inline-block;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  margin-bottom: 14px;
+}
+
+.pos-qr-bank-info {
+  background: #f6ffed;
+  border: 1px solid #b7eb8f;
+  padding: 10px 14px;
+  border-radius: 6px;
+  text-align: left;
+  margin-bottom: 12px;
+}
+
+.pos-qr-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2px;
+}
+
+.pos-qr-stk {
+  color: #1890ff;
+  font-weight: bold;
+}
+
+.pos-qr-amount {
+  color: #ff4d4f;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.pos-qr-customer-box {
+  background: #f0f5ff;
+  border: 1px solid #adc6ff;
+  padding: 10px 14px;
+  border-radius: 6px;
+  text-align: left;
+}
+
+.pos-qr-customer-heading {
+  font-weight: bold;
+  color: #1d39c4;
+  margin-bottom: 6px;
+}
+
+.pos-qr-customer-input {
+  margin-bottom: 6px;
+}
+
+/* Receipt Modal */
+.pos-receipt-modal-title {
+  color: #52c41a;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.pos-receipt-modal-icon {
+  margin-right: 8px;
+}
+
+.ant-btn.pos-btn-print-modal {
+  background: #1890ff;
+  font-weight: bold;
+}
+
+.pos-receipt-shop {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.pos-receipt-branch {
+  font-size: 13px;
+  font-weight: bold;
+  color: #1890ff;
+}
+
+.pos-receipt-sub {
+  font-size: 11px;
+  color: #555;
+}
+
+.pos-receipt-code {
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.pos-receipt-col-name {
+  width: 50%;
+}
+
+.pos-receipt-col-qty {
+  width: 15%;
+  text-align: center;
+}
+
+.pos-receipt-col-price {
+  width: 35%;
+  text-align: right;
+}
+
+.pos-receipt-cell-center {
+  text-align: center;
+}
+
+.pos-receipt-cell-right {
+  text-align: right;
+}
+
+.pos-receipt-summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.pos-receipt-total-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  font-weight: bold;
+  border-top: 1px dashed #333;
+  padding-top: 6px;
+  margin-top: 6px;
+}
+
+.pos-receipt-total-amount {
+  color: #d4380d;
+}
+
+.pos-receipt-meta-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+  font-size: 12px;
+}
+
+.pos-receipt-meta-row.compact {
+  margin-top: 2px;
+}
+
+.pos-receipt-thanks {
+  font-style: italic;
+  margin-bottom: 4px;
+}
+
+.pos-receipt-note {
+  font-size: 11px;
+}
+

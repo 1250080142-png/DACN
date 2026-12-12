@@ -1,0 +1,79 @@
+/* Trang Quản lý Kho (Admin) */
+.adminkho-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.adminkho-title {
+  margin: 0 !important;
+}
+
+.ant-btn.adminkho-import-btn {
+  border-color: #52c41a;
+  color: #52c41a;
+}
+
+.adminkho-stats-row {
+  margin-bottom: 16px;
+}
+
+.ant-card.adminkho-stat-card-blue {
+  background: #e6f7ff;
+  border-radius: 8px;
+}
+
+.ant-card.adminkho-stat-card-green {
+  background: #f6ffed;
+  border-radius: 8px;
+}
+
+.ant-card.adminkho-stat-card-orange {
+  background: #fff7e6;
+  border-radius: 8px;
+}
+
+.adminkho-stat-icon-blue {
+  color: #1890ff;
+}
+
+.adminkho-stat-icon-green {
+  color: #52c41a;
+}
+
+.ant-input-affix-wrapper.adminkho-search-input {
+  margin-bottom: 14px;
+  max-width: 420px;
+}
+
+.ant-tag.adminkho-total-tag {
+  font-size: 14px;
+  font-weight: bold;
+  padding: 3px 10px;
+}
+
+.ant-tag.adminkho-qty-tag {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.adminkho-preview-title {
+  font-size: 18px;
+  color: #1890ff;
+}
+
+.ant-btn.adminkho-confirm-btn {
+  background: #52c41a;
+  border-color: #52c41a;
+}
+
+.adminkho-alert {
+  margin-bottom: 16px;
+}
+
+.ant-input-number.adminkho-qty-input {
+  width: 100%;
+}

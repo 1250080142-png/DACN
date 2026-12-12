@@ -1,0 +1,285 @@
+/* CSS cho trang Đơn Hàng & Theo Dõi Tiến Trình */
+.ant-layout.donhang-layout {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.donhang-layout .donhang-page-header {
+  background: #001529;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.donhang-page-header-left {
+  display: flex;
+  align-items: center;
+}
+
+.donhang-page-header-title {
+  color: #fff;
+  margin-left: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.donhang-container {
+  padding: 30px 60px;
+}
+
+.ant-card.donhang-login-card {
+  max-width: 600px;
+  margin: 60px auto;
+  text-align: center;
+  border-radius: 16px;
+  padding: 30px;
+}
+
+.donhang-login-icon {
+  font-size: 64px;
+  color: #1890ff;
+  margin-bottom: 16px;
+}
+
+.donhang-login-desc {
+  font-size: 16px;
+}
+
+.donhang-login-actions {
+  margin-top: 16px;
+}
+
+.donhang-stats-row {
+  margin-bottom: 24px;
+}
+
+.donhang-stat-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0f0f0;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.donhang-stat-icon {
+  font-size: 28px;
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.donhang-stat-icon.blue {
+  background: #e6f7ff;
+  color: #1890ff;
+}
+
+.donhang-stat-icon.orange {
+  background: #fff7e6;
+  color: #fa8c16;
+}
+
+.donhang-stat-icon.cyan {
+  background: #e6fffb;
+  color: #13c2c2;
+}
+
+.donhang-stat-icon.green {
+  background: #f6ffed;
+  color: #52c41a;
+}
+
+.donhang-stat-label {
+  font-size: 13px;
+}
+
+.donhang-stat-value {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.ant-card.donhang-tabs-card {
+  border-radius: 12px;
+  margin-bottom: 24px;
+  padding: 0 12px;
+}
+
+.donhang-loading-wrap {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.ant-card.donhang-empty-card {
+  border-radius: 12px;
+  text-align: center;
+  padding: 50px 0;
+}
+
+.ant-btn.donhang-empty-btn {
+  margin-top: 16px;
+}
+
+.donhang-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e8e8e8;
+  margin-bottom: 24px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.donhang-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  border-color: #91d5ff;
+}
+
+.donhang-header {
+  padding: 18px 24px;
+  background: #fafafa;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.donhang-order-code {
+  font-size: 16px;
+  margin-right: 12px;
+}
+
+.donhang-order-date {
+  font-size: 13px;
+}
+
+.donhang-body {
+  padding: 24px;
+}
+
+.donhang-steps-wrapper {
+  background: #fbfdff;
+  border: 1px solid #e6f7ff;
+  border-radius: 10px;
+  padding: 24px 20px;
+  margin-bottom: 20px;
+}
+
+.donhang-cancelled-box {
+  text-align: center;
+  color: #ff4d4f;
+  padding: 10px 0;
+}
+
+.donhang-cancelled-icon {
+  font-size: 24px;
+  margin-right: 8px;
+}
+
+.donhang-cancelled-text {
+  color: #ff4d4f !important;
+  font-size: 16px;
+}
+
+.donhang-branch-info {
+  background: #fafafa;
+  padding: 10px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+
+.donhang-branch-icon {
+  color: #1890ff;
+  margin-right: 6px;
+}
+
+.donhang-branch-phone {
+  margin-left: 12px;
+}
+
+.donhang-phone-icon {
+  color: #52c41a;
+  margin-right: 4px;
+}
+
+.donhang-items-table {
+  width: 100%;
+  margin-top: 16px;
+}
+
+.donhang-items-heading {
+  font-size: 14px;
+  color: #595959;
+}
+
+.donhang-item-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px dashed #f0f0f0;
+}
+
+.donhang-item-row:last-child {
+  border-bottom: none;
+}
+
+.donhang-item-title {
+  font-size: 15px;
+}
+
+.donhang-item-meta {
+  font-size: 13px;
+  color: #8c8c8c;
+}
+
+.donhang-item-subtotal {
+  color: #262626;
+  font-size: 15px;
+}
+
+.donhang-items-fallback {
+  color: #8c8c8c;
+  font-style: italic;
+  margin-top: 6px;
+}
+
+.donhang-footer {
+  padding: 16px 24px;
+  background: #fdfdfd;
+  border-top: 1px solid #f0f0f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.donhang-total-amount {
+  font-size: 20px;
+  color: #ff4d4f !important;
+}
+
+.donhang-payment-line {
+  font-size: 12px;
+  color: #595959;
+  margin-top: 4px;
+}
+
+.ant-tag.donhang-acc-tag {
+  margin-left: 6px;
+}
+
+@media (max-width: 768px) {
+  .donhang-container {
+    padding: 16px;
+  }
+}

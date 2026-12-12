@@ -1,0 +1,261 @@
+/* CSS cho trang Tin Tức */
+.ant-layout.tintuc-layout {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.tintuc-layout .tintuc-header {
+  background: #001529;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tintuc-header-left {
+  display: flex;
+  align-items: center;
+}
+
+.tintuc-header-title {
+  color: #fff;
+  margin-left: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.tintuc-container {
+  padding: 30px 60px;
+}
+
+.tintuc-list-header {
+  margin-bottom: 28px;
+}
+
+.tintuc-list-title {
+  margin-bottom: 8px !important;
+}
+
+.tintuc-title-icon {
+  color: #1890ff;
+}
+
+.tintuc-list-subtitle {
+  font-size: 15px;
+}
+
+.tintuc-cat-space {
+  margin-top: 12px;
+}
+
+.tintuc-card {
+  border-radius: 12px;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  border: 1px solid #f0f0f0;
+  cursor: pointer;
+}
+
+.tintuc-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+  border-color: #91d5ff;
+}
+
+.tintuc-card-cover {
+  overflow: hidden;
+  position: relative;
+}
+
+.tintuc-card-image {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.tintuc-card:hover .tintuc-card-image {
+  transform: scale(1.05);
+}
+
+.ant-tag.tintuc-card-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.tintuc-card-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 12px;
+  color: #8c8c8c;
+}
+
+.tintuc-card-title {
+  font-size: 17px !important;
+  line-height: 1.4 !important;
+  margin-bottom: 10px !important;
+}
+
+.tintuc-card-summary {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 16px !important;
+}
+
+.tintuc-card-footer {
+  margin-top: auto;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.ant-btn.tintuc-read-more-btn {
+  padding: 0;
+  font-weight: bold;
+}
+
+.tintuc-detail-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 36px 48px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.ant-btn.tintuc-back-link {
+  padding-left: 0;
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.tintuc-breadcrumb {
+  margin-bottom: 16px;
+}
+
+.tintuc-detail-meta {
+  margin-bottom: 12px;
+}
+
+.ant-tag.tintuc-detail-tag {
+  font-size: 14px;
+  padding: 2px 10px;
+}
+
+.tintuc-detail-title {
+  font-size: 28px !important;
+  margin-top: 12px !important;
+  margin-bottom: 20px !important;
+  line-height: 1.4 !important;
+}
+
+.tintuc-detail-banner {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 20px 0 28px 0;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.tintuc-highlight-box {
+  background: #e6f7ff;
+  border: 1px solid #91d5ff;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 24px 0;
+}
+
+.tintuc-highlight-heading {
+  font-size: 16px;
+  color: #0050b3;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.tintuc-highlight-text {
+  margin: 0 !important;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.tintuc-section-block {
+  margin-bottom: 24px;
+}
+
+.tintuc-section-title {
+  font-size: 20px !important;
+  color: #1f1f1f !important;
+  margin-bottom: 12px !important;
+}
+
+.tintuc-section-text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #434343;
+}
+
+.tintuc-quote-box {
+  background: #f6ffed;
+  border-left: 4px solid #52c41a;
+  padding: 16px 20px;
+  border-radius: 0 8px 8px 0;
+  margin: 24px 0;
+  font-style: italic;
+  font-size: 16px;
+  color: #262626;
+}
+
+.tintuc-tags-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.tintuc-tags-label {
+  margin-right: 8px;
+}
+
+.ant-tag.tintuc-tag-chip {
+  padding: 4px 10px;
+}
+
+.tintuc-related-title {
+  margin-bottom: 16px !important;
+}
+
+.ant-card.tintuc-related-card {
+  border-radius: 8px;
+}
+
+.tintuc-related-card-title {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.tintuc-related-card-meta {
+  font-size: 12px;
+}
+
+.tintuc-detail-footer {
+  text-align: center;
+  margin-top: 36px;
+}
+
+@media (max-width: 768px) {
+  .tintuc-container {
+    padding: 16px;
+  }
+
+  .tintuc-detail-card {
+    padding: 20px 16px;
+  }
+}

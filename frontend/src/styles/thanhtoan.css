@@ -1,0 +1,620 @@
+/* --- THANHTOAN.CSS --- */
+.thanhtoan-layout {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.thanhtoan-header {
+  background: #001529;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+}
+
+.thanhtoan-title {
+  color: #fff;
+  margin-left: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.thanhtoan-content {
+  padding: 40px 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.thanhtoan-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 24px;
+}
+
+.thanhtoan-card {
+  border-radius: 8px;
+}
+
+.thanhtoan-branch-box {
+  max-height: 150px;
+  overflow-y: auto;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.thanhtoan-radio-item {
+  padding: 10px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.thanhtoan-bank-container {
+  background: #f0f5ff;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #adc6ff;
+  margin-bottom: 16px;
+}
+
+.thanhtoan-bank-item {
+  padding: 8px 12px;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: normal;
+  font-size: 13px;
+  color: #262626;
+  transition: all 0.2s;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+}
+
+.thanhtoan-bank-item:hover {
+  border-color: #1890ff;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.2);
+}
+
+.thanhtoan-bank-item.active {
+  background: #e6f7ff;
+  color: #1890ff;
+  font-weight: 600;
+  border-color: #1890ff;
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.25);
+}
+
+.thanhtoan-bank-item-logo {
+  width: 32px;
+  height: 24px;
+  object-fit: contain;
+  flex-shrink: 0;
+  background: #fff;
+  border-radius: 4px;
+}
+
+.thanhtoan-bank-item-name {
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.thanhtoan-bank-selected-box {
+  background: #e6f7ff;
+  border: 1px solid #91d5ff;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+.thanhtoan-submit-btn {
+  background: #52c41a !important;
+  height: 48px;
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 12px;
+}
+
+.thanhtoan-qr-box {
+  background: #fff;
+  padding: 16px;
+  display: inline-block;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.thanhtoan-bank-info {
+  background: #f6ffed;
+  border: 1px solid #b7eb8f;
+  padding: 12px;
+  border-radius: 6px;
+  text-align: left;
+}
+
+/* --- VIRTUAL BANK CARD PREVIEW --- */
+.virtual-card-wrapper {
+  background: linear-gradient(135deg, #0d253f 0%, #173f6c 50%, #0d2035 100%);
+  border-radius: 12px;
+  padding: 16px 20px;
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(0, 21, 41, 0.25);
+  margin-top: 14px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.virtual-card-chip {
+  width: 36px;
+  height: 26px;
+  background: linear-gradient(135deg, #ffd700 0%, #d48806 100%);
+  border-radius: 4px;
+  display: inline-block;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.virtual-card-number {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 17px;
+  letter-spacing: 2.5px;
+  font-weight: bold;
+  margin: 12px 0 6px 0;
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.virtual-card-holder {
+  font-size: 13px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #e6f7ff;
+}
+
+.sample-account-btn {
+  background: #f0f5ff;
+  border: 1px solid #adc6ff;
+  color: #1d39c4;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.sample-account-btn:hover {
+  background: #d6e4ff;
+  border-color: #2f54eb;
+  transform: translateY(-1px);
+}
+
+/* --- REFACTORED INLINE STYLES --- */
+.thanhtoan-full-width {
+  width: 100%;
+}
+
+.thanhtoan-product-thumb {
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.thanhtoan-product-title {
+  font-weight: 500;
+  font-size: 13px;
+}
+
+.thanhtoan-product-qty {
+  font-size: 11px;
+  color: #8c8c8c;
+}
+
+.thanhtoan-method-icon {
+  margin-right: 8px;
+  font-size: 18px;
+}
+
+.thanhtoan-method-icon.cod {
+  color: #52c41a;
+}
+
+.thanhtoan-method-icon.bank {
+  color: #1890ff;
+}
+
+.thanhtoan-method-icon.card {
+  color: #fa8c16;
+}
+
+.thanhtoan-method-icon.online {
+  color: #722ed1;
+}
+
+.thanhtoan-bank-heading {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.thanhtoan-bank-tabs.ant-tabs {
+  margin-bottom: 12px;
+}
+
+.thanhtoan-transfer-card {
+  margin-top: 16px;
+  background: #fff;
+  border: 1px solid #91d5ff;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.thanhtoan-transfer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px dashed #d9d9d9;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+}
+
+.thanhtoan-transfer-logo {
+  height: 38px;
+  max-width: 60px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 6px;
+  border: 1px solid #e8e8e8;
+  padding: 2px 6px;
+}
+
+.thanhtoan-transfer-title {
+  font-weight: bold;
+  font-size: 15px;
+  color: #1890ff;
+}
+
+.thanhtoan-transfer-subtitle {
+  font-size: 12px;
+}
+
+.thanhtoan-qr-col {
+  text-align: center;
+}
+
+.thanhtoan-qr-preview {
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #e8e8e8;
+  display: inline-block;
+}
+
+.thanhtoan-qr-img {
+  display: block;
+  margin: 0 auto;
+}
+
+.thanhtoan-qr-caption {
+  font-size: 11px;
+  color: #595959;
+  margin-top: 4px;
+}
+
+.thanhtoan-transfer-details {
+  font-size: 13px;
+  line-height: 24px;
+}
+
+.thanhtoan-copy-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.thanhtoan-stk-text {
+  color: #1890ff;
+  font-weight: bold;
+}
+
+.thanhtoan-amount-text {
+  color: #ff4d4f;
+  font-weight: bold;
+}
+
+.ant-btn.thanhtoan-copy-btn {
+  padding: 0 4px;
+}
+
+.thanhtoan-note-row {
+  font-size: 12px;
+  color: #8c8c8c;
+}
+
+.thanhtoan-note-code {
+  color: #52c41a;
+  font-weight: bold;
+}
+
+.ant-divider.thanhtoan-divider-sm {
+  margin: 14px 0;
+}
+
+.thanhtoan-customer-bank-box {
+  background: #f6ffed;
+  border: 1.5px solid #b7eb8f;
+  padding: 16px 18px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(82, 196, 26, 0.1);
+}
+
+.thanhtoan-customer-bank-header {
+  font-weight: bold;
+  color: #135200;
+  font-size: 15px;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.thanhtoan-shield-icon {
+  color: #52c41a;
+  font-size: 18px;
+}
+
+.thanhtoan-customer-bank-desc {
+  font-size: 12px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.thanhtoan-field-label {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.thanhtoan-required-star {
+  color: red;
+}
+
+.thanhtoan-verify-label {
+  font-weight: 600;
+  color: #52c41a;
+  white-space: nowrap;
+}
+
+.ant-form-item.thanhtoan-form-item-compact {
+  margin-bottom: 0;
+}
+
+.thanhtoan-bank-option-logo {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.ant-select.thanhtoan-select-40 {
+  width: 100%;
+  height: 40px;
+}
+
+.ant-input-affix-wrapper.thanhtoan-input-40,
+.ant-input.thanhtoan-input-40 {
+  height: 40px;
+}
+
+.thanhtoan-prefix-icon {
+  color: #1890ff;
+}
+
+.ant-btn.thanhtoan-verify-btn {
+  height: 40px;
+  font-weight: 600;
+  background: #52c41a;
+  border-color: #52c41a;
+  border-radius: 6px;
+}
+
+.thanhtoan-owner-col {
+  margin-top: 14px;
+}
+
+.thanhtoan-owner-label {
+  font-weight: 600;
+}
+
+.virtual-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.virtual-card-brand-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.virtual-card-bank-name {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.ant-tag.virtual-card-tag {
+  margin: 0;
+  font-weight: bold;
+  font-size: 10px;
+}
+
+.virtual-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.virtual-card-holder-label {
+  font-size: 10px;
+  color: #bfbfbf;
+  text-transform: uppercase;
+}
+
+.virtual-card-napas {
+  text-align: right;
+}
+
+.virtual-card-napas .ant-tag {
+  margin: 0;
+}
+
+.thanhtoan-customer-bank-hint {
+  font-size: 12px;
+  color: #595959;
+  margin-top: 10px;
+}
+
+.thanhtoan-info-icon {
+  color: #1890ff;
+  margin-right: 5px;
+}
+
+.ant-card.thanhtoan-summary-card {
+  height: fit-content;
+}
+
+.thanhtoan-summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.thanhtoan-summary-row.shipping {
+  margin-bottom: 16px;
+}
+
+.thanhtoan-shipping-free {
+  color: #52c41a;
+}
+
+.thanhtoan-summary-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.thanhtoan-summary-total-value {
+  color: #ff4d4f;
+}
+
+.thanhtoan-modal-title {
+  color: #1890ff;
+  font-size: 17px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.thanhtoan-modal-title-logo {
+  height: 26px;
+  max-width: 45px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 4px;
+  padding: 2px 4px;
+  border: 1px solid #eee;
+}
+
+.ant-btn.thanhtoan-modal-submit-btn {
+  background: #52c41a;
+  font-weight: bold;
+}
+
+.thanhtoan-modal-body {
+  padding: 4px 0;
+}
+
+.thanhtoan-reconcile-box {
+  background: #fafafa;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+}
+
+.thanhtoan-reconcile-heading {
+  font-weight: bold;
+  color: #1890ff;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.thanhtoan-reconcile-left {
+  border-right: 1px dashed #d9d9d9;
+  padding-right: 12px;
+}
+
+.thanhtoan-reconcile-right {
+  padding-left: 12px;
+}
+
+.thanhtoan-reconcile-side-label {
+  font-size: 11px;
+  color: #8c8c8c;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.thanhtoan-reconcile-info {
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+.thanhtoan-reconcile-stk-receiver {
+  color: #52c41a;
+  font-weight: bold;
+}
+
+.thanhtoan-modal-desc {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.thanhtoan-modal-qr-wrap {
+  text-align: center;
+}
+
+.thanhtoan-qr-box.compact {
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.thanhtoan-bank-info.modal-info {
+  margin-bottom: 16px;
+}
+
+.thanhtoan-modal-copy-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.thanhtoan-modal-copy-row.spaced {
+  margin-top: 4px;
+}
+
+.thanhtoan-modal-amount {
+  color: #ff4d4f;
+  font-weight: bold;
+  font-size: 16px;
+}
+

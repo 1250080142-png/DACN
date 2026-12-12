@@ -1,0 +1,19 @@
+# Thư mục chứa hình ảnh bìa sách (Bìa Sách Giấy)
+
+Bạn hãy sao chép hoặc lưu các file ảnh bìa sách của bạn vào thư mục này:
+`frontend/public/books/`
+
+### 1. Cách đặt tên và sử dụng:
+- Ví dụ bạn lưu file ảnh là:
+  - `cac-mac.jpg`
+  - `bao-dai.jpg`
+  - `y-gia-tam-linh.jpg`
+  - `hai-cang-vien-dong.jpg`
+  - `sach1.jpg`, `sach2.png`, ...
+
+### 2. Đường dẫn truy cập trong code hoặc database:
+- Trên web, hệ thống tự động đọc theo đường dẫn gốc: `/books/tên-file.jpg`
+- Nếu bạn nhập vào database hoặc API:
+  - Trường `hinh_anh`: `/books/ten-file.jpg`
+  - Hoặc nếu lưu chỉ tên file `ten-file.jpg`: hệ thống sẽ tự động ghép `/books/ten-file.jpg`.
+

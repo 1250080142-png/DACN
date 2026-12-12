@@ -1,0 +1,31 @@
+.client-header {
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.client-logo {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: #1677ff;
+  cursor: pointer;
+}
+
+.client-search {
+  width: 42%;
+  min-width: 320px;
+}
+
+.client-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}

@@ -1,0 +1,210 @@
+/* CSS cho trang Giới Thiệu */
+.ant-layout.gioithieu-layout {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.gioithieu-layout .gioithieu-header {
+  background: #001529;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gioithieu-header-left {
+  display: flex;
+  align-items: center;
+}
+
+.gioithieu-header-title {
+  color: #fff;
+  margin-left: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.gioithieu-container {
+  padding: 30px 60px;
+}
+
+@media (max-width: 768px) {
+  .gioithieu-container {
+    padding: 16px;
+  }
+}
+
+.gioithieu-hero {
+  position: relative;
+  background: linear-gradient(135deg, rgba(0, 21, 41, 0.92) 0%, rgba(24, 144, 255, 0.85) 100%),
+    url('https://images.unsplash.com/photo-1507842229458-7c593c660dd7?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  border-radius: 16px;
+  padding: 60px 40px;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.ant-tag.gioithieu-hero-tag {
+  font-size: 14px;
+  padding: 4px 12px;
+  margin-bottom: 16px;
+}
+
+.gioithieu-hero-title {
+  color: #fff !important;
+  font-size: 38px !important;
+  font-weight: 800;
+  margin-bottom: 16px !important;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.gioithieu-hero-subtitle {
+  color: #e6f7ff !important;
+  font-size: 18px !important;
+  max-width: 750px;
+  margin: 0 auto !important;
+  line-height: 1.6;
+}
+
+.gioithieu-section {
+  margin-bottom: 40px;
+}
+
+.gioithieu-stat-card {
+  text-align: center;
+  padding: 24px 16px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0f0f0;
+  transition: transform 0.3s ease;
+}
+
+.gioithieu-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(24, 144, 255, 0.15);
+}
+
+.gioithieu-stat-number {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1890ff;
+  margin-bottom: 4px;
+}
+
+.ant-card.gioithieu-story-card {
+  border-radius: 16px;
+  margin-bottom: 40px;
+  padding: 16px;
+}
+
+.ant-tag.gioithieu-about-tag {
+  margin-bottom: 8px;
+}
+
+.gioithieu-story-title {
+  margin-top: 0 !important;
+  margin-bottom: 16px !important;
+}
+
+.gioithieu-story-p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #595959;
+}
+
+.gioithieu-story-actions {
+  margin-top: 12px;
+}
+
+.gioithieu-image-box {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  height: 100%;
+}
+
+.gioithieu-image-box img {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  max-height: 380px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.gioithieu-image-box:hover img {
+  transform: scale(1.04);
+}
+
+.gioithieu-section-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.gioithieu-section-heading {
+  margin-bottom: 8px !important;
+}
+
+.gioithieu-section-icon {
+  color: #1890ff;
+}
+
+.gioithieu-section-subtitle {
+  font-size: 16px;
+}
+
+.ant-card.gioithieu-space-card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.gioithieu-space-img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.gioithieu-feature-card {
+  height: 100%;
+  border-radius: 12px;
+  border: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+  background: #fff;
+}
+
+.gioithieu-feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  border-color: #91d5ff;
+}
+
+.gioithieu-feature-icon {
+  font-size: 36px;
+  margin-bottom: 16px;
+}
+
+.gioithieu-feature-icon.green {
+  color: #52c41a;
+}
+
+.gioithieu-feature-icon.blue {
+  color: #1890ff;
+}
+
+.gioithieu-feature-icon.orange {
+  color: #fa8c16;
+}
+
+.gioithieu-feature-icon.purple {
+  color: #722ed1;
+}
+
+.gioithieu-feature-title {
+  margin-bottom: 8px !important;
+}
+
+.gioithieu-feature-desc {
+  font-size: 14px;
+}

@@ -1,0 +1,29 @@
+/* Trang Quản lý Doanh thu (Admin) */
+.admindoanhthu-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.admindoanhthu-title {
+  margin: 0 !important;
+}
+
+.admindoanhthu-calendar-icon {
+  color: #1890ff;
+}
+
+.admindoanhthu-revenue-text {
+  color: #3f8600;
+}
+
+.admindoanhthu-stats-row {
+  margin-bottom: 24px;
+}
+
+.admindoanhthu-daily-table {
+  margin-bottom: 24px;
+}

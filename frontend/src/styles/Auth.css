@@ -1,0 +1,144 @@
+/* --- CSS CHO TRANG ĐĂNG NHẬP, ĐĂNG KÝ & QUÊN MẬT KHẨU --- */
+.auth-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: #f0f2f5;
+  overflow: hidden;
+}
+
+/* Phần Banner bên trái */
+.auth-banner {
+  flex: 1;
+  background: linear-gradient(135deg, #001529 0%, #1890ff 100%);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  text-align: center;
+}
+
+.auth-banner-icon {
+  font-size: 64px;
+  color: #1890ff;
+  margin-bottom: 20px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 50%;
+}
+
+.auth-banner-icon.register {
+  color: #52c41a;
+}
+
+.auth-banner h1 {
+  color: #fff !important;
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.auth-banner p {
+  color: #d9d9d9;
+  font-size: 18px;
+  max-width: 450px;
+  line-height: 1.6;
+}
+
+/* Phần Form bên phải */
+.auth-form-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: #ffffff;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 20px;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.auth-title {
+  text-align: center;
+  font-weight: bold !important;
+  color: #001529;
+  margin-bottom: 8px !important;
+}
+
+.auth-subtitle {
+  text-align: center;
+  display: block;
+  margin-bottom: 30px !important;
+  color: #8c8c8c !important;
+}
+
+.auth-input-icon {
+  color: #bfbfbf;
+}
+
+.auth-submit-item {
+  margin-bottom: 15px;
+}
+
+.auth-submit-btn {
+  height: 45px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.ant-btn.auth-submit-btn-register {
+  height: 45px;
+  font-weight: bold;
+  font-size: 16px;
+  background: #52c41a;
+  border-color: #52c41a;
+}
+
+.auth-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.ant-btn.auth-link-btn {
+  padding: 0;
+}
+
+/* Trang Quên mật khẩu */
+.forgot-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0f2f5;
+}
+
+.ant-card.forgot-card {
+  width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.forgot-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.forgot-footer {
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* Responsive cho thiết bị màn hình nhỏ */
+@media (max-width: 768px) {
+  .auth-banner {
+    display: none;
+  }
+}

@@ -1,0 +1,45 @@
+# Bỏ qua các file tài liệu, báo cáo, bản sao lưu và file tạm ở thư mục gốc
+/*.docx
+/*.pptx
+/*.drawio
+/*.drawio.*
+/*.bkp
+/*.puml
+/*.py
+/*.xlsx
+~$*
+.$*
+.!*
+/ac/
+/backup/
+/giao_dien/
+/img/
+/sq/
+
+# Python / Django
+backend/venv/
+backend/.venv/
+backend/env/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3
+db.sqlite3
+backend/.env
+backend/media/
+backend/staticfiles/
+
+# Node / Vite / React
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/.env
+*.log
+npm-debug.log*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

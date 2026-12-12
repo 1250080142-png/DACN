@@ -1,0 +1,66 @@
+/* Layout Admin Portal */
+.ant-layout.admin-layout {
+  min-height: 100vh;
+}
+
+.admin-logo {
+  height: 32px;
+  margin: 16px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  text-align: center;
+  line-height: 32px;
+  font-weight: bold;
+}
+
+.admin-layout .admin-header {
+  background: #fff;
+  padding: 0 24px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.admin-layout .admin-content {
+  margin: 16px;
+}
+
+.admin-content-inner {
+  padding: 24px;
+  min-height: 360px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+/* AdminDashboard */
+.admin-dashboard-brand {
+  height: 64px;
+  margin: 16px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admin-layout .admin-dashboard-header {
+  padding: 0 24px;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 4px rgba(0, 21, 41, 0.08);
+}
+
+.admin-dashboard-greeting {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.admin-layout .admin-dashboard-content {
+  margin: 24px 16px;
+  padding: 24px;
+  background: #fff;
+  min-height: 280px;
+}
